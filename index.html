@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Cortex Able Bridge</title>
+  <style>
+    :root {
+      --primary: #6C63FF;
+      --primary-dark: #4B44CC;
+      --bg: #0F0F1A;
+      --surface: #1A1A2E;
+      --surface2: #232342;
+      --text: #E8E8F0;
+      --text-muted: #9090B0;
+      --border: #2E2E4E;
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+
+    /* HEADER */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(135deg, var(--primary), #9B59B6);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+    }
+
+    .logo-text {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .logo-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* LANGUAGE TOGGLE */
+    .lang-toggle {
+      display: flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .lang-btn {
+      padding: 8px 18px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 500;
+      transition: all 0.2s;
+    }
+
+    .lang-btn.active {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(160deg, var(--surface) 0%, var(--bg) 100%);
+      padding: 60px 24px 40px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero h1 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #fff 0%, var(--primary) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      max-width: 600px;
+      margin: 0 auto 16px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 6px 16px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    /* MAIN CONTENT */
+    main {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    /* SECTION CARDS */
+    .section-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px;
+      margin-bottom: 20px;
+    }
+
+    .section-card h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-card h2 .icon {
+      font-size: 1.3rem;
+    }
+
+    .section-card h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 20px 0 8px;
+    }
+
+    .section-card p {
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .section-card ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .section-card ul li {
+      color: var(--text-muted);
+      padding: 5px 0 5px 20px;
+      position: relative;
+    }
+
+    .section-card ul li::before {
+      content: '›';
+      position: absolute;
+      left: 0;
+      color: var(--primary);
+      font-weight: 700;
+    }
+
+    /* DATA TABLE */
+    .data-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .data-item {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+    }
+
+    .data-item .label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .data-item .value {
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    /* HIGHLIGHT BOX */
+    .highlight {
+      background: rgba(108, 99, 255, 0.1);
+      border-left: 3px solid var(--primary);
+      border-radius: 0 8px 8px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+      color: var(--text);
+      font-size: 14px;
+    }
+
+    /* CONTACT */
+    .contact-box {
+      background: linear-gradient(135deg, rgba(108,99,255,0.15), rgba(155,89,182,0.15));
+      border: 1px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 28px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .contact-box h2 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .contact-box p { color: var(--text-muted); margin-bottom: 16px; }
+
+    .contact-box a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact-box a:hover { text-decoration: underline; }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--text-muted);
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* LANG SECTIONS */
+    [data-lang] { display: none; }
+    .show { display: block !important; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.6rem; }
+      .data-grid { grid-template-columns: 1fr; }
+      .section-card { padding: 20px; }
+      header { flex-direction: column; gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <div class="logo-icon">🧠</div>
+    <div>
+      <div class="logo-text">Cortex Able Bridge</div>
+      <div class="logo-sub">by Motivex Intelligence</div>
+    </div>
+  </div>
+  <div class="lang-toggle">
+    <button class="lang-btn active" onclick="setLang('en')" id="btn-en">English</button>
+    <button class="lang-btn" onclick="setLang('tr')" id="btn-tr">Türkçe</button>
+  </div>
+</header>
+
+<!-- ===================== ENGLISH ===================== -->
+<div data-lang="en" class="show">
+
+  <div class="hero">
+    <h1>Privacy Policy</h1>
+    <p>We are committed to protecting your privacy and handling your data with transparency and care.</p>
+    <span class="badge">Last updated: April 6, 2026</span>
+  </div>
+
+  <main>
+
+    <div class="section-card">
+      <h2><span class="icon">📋</span> 1. Introduction</h2>
+      <p>
+        Welcome to <strong>Cortex Able Bridge</strong>, developed and operated by <strong>Motivex Intelligence</strong>
+        ("we", "our", or "us"). This Privacy Policy explains how we collect, use, disclose, and safeguard your
+        information when you use our mobile application ("App") available on Android and iOS platforms.
+      </p>
+      <p>
+        By using the App, you agree to the collection and use of information in accordance with this policy.
+        If you do not agree, please discontinue use of the App.
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🗂️</span> 2. Information We Collect</h2>
+
+      <h3>2.1 Account & Profile Information</h3>
+      <ul>
+        <li>Name and email address (via Google Sign-In or Apple Sign-In)</li>
+        <li>Profile photo URL (if provided by your sign-in provider)</li>
+        <li>Anonymous user identifier (for guest sessions)</li>
+        <li>Account creation date and last login timestamp</li>
+      </ul>
+
+      <h3>2.2 Cognitive Assessment Data</h3>
+      <ul>
+        <li>Test results from 10 cognitive test types (Digit Span, Visual Memory, CPT, Flanker, WCST, Switch Task, Tower of Hanoi, Logic Puzzles, Mental Arithmetic, Numbers & Operations)</li>
+        <li>Cognitive level scores and overall profile ratings</li>
+        <li>Assessment completion timestamps and session metadata</li>
+      </ul>
+
+      <h3>2.3 EEG / Biometric Data</h3>
+      <ul>
+        <li>Raw EEG signals sampled at 256 Hz from a connected BLE device</li>
+        <li>Computed brain-wave band powers: Delta, Theta, Alpha, Beta, Gamma</li>
+        <li>Derived cognitive indices: Attention level, Relaxation level, Cognitive Load</li>
+        <li>Session duration and device identifiers</li>
+      </ul>
+
+      <h3>2.4 Training & Progress Data</h3>
+      <ul>
+        <li>Training session records (exercises completed, scores, timestamps)</li>
+        <li>Weekly progress reports and trend analytics</li>
+        <li>Notification preferences and reminder schedules</li>
+      </ul>
+
+      <h3>2.5 Device & Technical Information</h3>
+      <ul>
+        <li>Device type and operating system version</li>
+        <li>Bluetooth device connection logs</li>
+        <li>App crash reports and performance diagnostics (via Firebase Crashlytics)</li>
+        <li>Language and theme preferences stored locally</li>
+      </ul>
+
+      <div class="data-grid">
+        <div class="data-item">
+          <div class="label">Storage</div>
+          <div class="value">Firebase Firestore (cloud) + SharedPreferences (local)</div>
+        </div>
+        <div class="data-item">
+          <div class="label">Auth Provider</div>
+          <div class="value">Firebase Authentication</div>
+        </div>
+        <div class="data-item">
+          <div class="label">Platform</div>
+          <div class="value">Android & iOS</div>
+        </div>
+        <div class="data-item">
+          <div class="label">Database</div>
+          <div class="value">cortex-able-bridge (non-default Firestore)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🎯</span> 3. How We Use Your Information</h2>
+      <p>We use the collected data for the following purposes:</p>
+      <ul>
+        <li><strong>Providing core services:</strong> Running cognitive assessments, training sessions, and EEG analysis</li>
+        <li><strong>Personalization:</strong> Adapting difficulty levels and training programs to your cognitive profile</li>
+        <li><strong>Progress tracking:</strong> Generating weekly reports and trend charts</li>
+        <li><strong>Notifications:</strong> Sending daily reminders and training completion alerts (with your consent)</li>
+        <li><strong>Security:</strong> Authenticating users and preventing unauthorized access</li>
+        <li><strong>Improvement:</strong> Analyzing anonymized usage patterns to improve the App</li>
+        <li><strong>Legal compliance:</strong> Meeting our obligations under applicable law</li>
+      </ul>
+      <div class="highlight">
+        We do <strong>not</strong> use your cognitive or EEG data for advertising purposes, and we do <strong>not</strong> sell your personal data to third parties.
+      </div>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🔗</span> 4. Data Sharing & Third Parties</h2>
+      <p>We share data only in the following limited circumstances:</p>
+
+      <h3>4.1 Service Providers</h3>
+      <ul>
+        <li><strong>Google Firebase:</strong> Authentication, Firestore database, Crashlytics diagnostics — governed by Google's Privacy Policy</li>
+        <li><strong>Google Sign-In / Apple Sign-In:</strong> OAuth identity providers — governed by their respective policies</li>
+        <li><strong>Google Fonts (Poppins):</strong> Font delivery via CDN — no personal data transmitted</li>
+      </ul>
+
+      <h3>4.2 Health Platforms</h3>
+      <ul>
+        <li><strong>Apple HealthKit (iOS):</strong> Data may be read/written only with your explicit permission</li>
+        <li><strong>Android Health Connect:</strong> Data may be read/written only with your explicit permission</li>
+      </ul>
+
+      <h3>4.3 Legal Requirements</h3>
+      <p>We may disclose data when required by law, court order, or to protect the rights and safety of our users.</p>
+
+      <h3>4.4 Business Transfers</h3>
+      <p>In the event of a merger or acquisition, your data may be transferred. You will be notified via the App or email before any such transfer occurs.</p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">📍</span> 5. Data Storage & Retention</h2>
+      <ul>
+        <li>Data is stored in Google Cloud (Firestore) servers, primarily in the region configured for the <code>cortex-able-bridge-7fdf4</code> project</li>
+        <li>Account and assessment data is retained as long as your account is active</li>
+        <li>Upon account deletion, your data is permanently deleted within <strong>30 days</strong></li>
+        <li>EEG session data is append-only; you may request deletion via support</li>
+        <li>Local preferences (theme, language) are stored on your device and cleared when the app is uninstalled</li>
+      </ul>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🔒</span> 6. Data Security</h2>
+      <ul>
+        <li>All data in transit is encrypted via TLS/HTTPS</li>
+        <li>Firestore Security Rules enforce <code>request.auth.uid == resource.data.userId</code> — you can only access your own data</li>
+        <li>Authentication tokens are stored in device-level Secure Storage (iOS Keychain / Android Keystore)</li>
+        <li>We perform regular security reviews of our Firebase configuration</li>
+        <li>Sensitive credentials are never stored in source code or client bundles</li>
+      </ul>
+      <div class="highlight">
+        No method of electronic transmission is 100% secure. While we strive to protect your data, we cannot guarantee absolute security.
+      </div>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">📱</span> 7. Device Permissions</h2>
+      <p>The App requests the following device permissions:</p>
+
+      <h3>Android</h3>
+      <ul>
+        <li><strong>BLUETOOTH_SCAN / BLUETOOTH_CONNECT</strong> (Android 12+) or <strong>ACCESS_FINE_LOCATION</strong> (older): Required to discover and connect to EEG BLE devices</li>
+        <li><strong>Health Connect</strong>: Optional, for wearable health data integration</li>
+        <li><strong>POST_NOTIFICATIONS</strong> (Android 13+): For training reminders and alerts</li>
+      </ul>
+
+      <h3>iOS</h3>
+      <ul>
+        <li><strong>NSBluetoothAlwaysUsageDescription</strong>: Required for EEG device BLE connection</li>
+        <li><strong>HealthKit</strong> (read/write with background delivery): Optional health data integration</li>
+        <li><strong>Sign in with Apple</strong>: Authentication</li>
+      </ul>
+      <p>You can revoke permissions at any time in your device Settings. Revoking Bluetooth permission will disable EEG functionality.</p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">👤</span> 8. Your Rights</h2>
+      <p>Depending on your jurisdiction, you may have the following rights:</p>
+      <ul>
+        <li><strong>Access:</strong> Request a copy of the personal data we hold about you</li>
+        <li><strong>Correction:</strong> Request correction of inaccurate data</li>
+        <li><strong>Deletion:</strong> Request deletion of your account and associated data</li>
+        <li><strong>Portability:</strong> Request your data in a machine-readable format</li>
+        <li><strong>Restriction:</strong> Request we limit processing of your data</li>
+        <li><strong>Objection:</strong> Object to certain types of processing</li>
+        <li><strong>Withdraw consent:</strong> Withdraw previously given consent at any time</li>
+      </ul>
+      <p>To exercise these rights, contact us at the email below. We will respond within <strong>30 days</strong>.</p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🧒</span> 9. Children's Privacy</h2>
+      <p>
+        Cortex Able Bridge is not directed to children under the age of <strong>13</strong> (or 16 in the EU under GDPR).
+        We do not knowingly collect personal information from children. If we discover that a child has provided
+        personal information, we will promptly delete it. If you believe a child has provided us data,
+        please contact us immediately.
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🌍</span> 10. International Data Transfers</h2>
+      <p>
+        Your data may be processed in countries outside your country of residence, including the United States,
+        where Google's servers are located. By using the App, you consent to this transfer. We ensure appropriate
+        safeguards are in place in accordance with applicable data protection laws.
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🔔</span> 11. Push Notifications</h2>
+      <p>
+        We may send push notifications for daily reminders, weekly progress reports, and training completion alerts.
+        You can disable notifications at any time via your device Settings or within the App's notification preferences.
+        Disabling notifications will not affect your ability to use core App features.
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🔄</span> 12. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the top.
+        For material changes, we will notify you via in-app notification or email at least <strong>14 days</strong> before
+        the change takes effect. Continued use after the effective date constitutes acceptance of the updated policy.
+      </p>
+    </div>
+
+    <div class="contact-box">
+      <h2>📬 Contact Us</h2>
+      <p>For privacy questions, data requests, or to exercise your rights, please reach out:</p>
+      <p>
+        <strong>Motivex Intelligence</strong><br/>
+        Email: <a href="mailto:privacy@motivexintelligence.com">privacy@motivexintelligence.com</a>
+      </p>
+    </div>
+
+  </main>
+</div>
+
+<!-- ===================== TURKISH ===================== -->
+<div data-lang="tr">
+
+  <div class="hero">
+    <h1>Gizlilik Politikası</h1>
+    <p>Gizliliğinizi korumayı ve verilerinizi şeffaflık ile özenle yönetmeyi taahhüt ediyoruz.</p>
+    <span class="badge">Son güncelleme: 6 Nisan 2026</span>
+  </div>
+
+  <main>
+
+    <div class="section-card">
+      <h2><span class="icon">📋</span> 1. Giriş</h2>
+      <p>
+        <strong>Motivex Intelligence</strong> ("biz", "bizim" veya "şirket") tarafından geliştirilen ve işletilen
+        <strong>Cortex Able Bridge</strong> uygulamasına hoş geldiniz. Bu Gizlilik Politikası, Android ve iOS platformlarında
+        sunulan mobil uygulamamızı ("Uygulama") kullandığınızda bilgilerinizi nasıl topladığımızı, kullandığımızı,
+        ifşa ettiğimizi ve koruduğumuzu açıklamaktadır.
+      </p>
+      <p>
+        Uygulamayı kullanarak bu politikaya uygun olarak bilgi toplanmasını ve kullanılmasını kabul etmiş olursunuz.
+        Kabul etmiyorsanız lütfen Uygulamayı kullanmayı bırakınız.
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🗂️</span> 2. Topladığımız Bilgiler</h2>
+
+      <h3>2.1 Hesap ve Profil Bilgileri</h3>
+      <ul>
+        <li>Ad ve e-posta adresi (Google veya Apple ile giriş yoluyla)</li>
+        <li>Profil fotoğrafı URL'si (giriş sağlayıcınız tarafından sağlanıyorsa)</li>
+        <li>Anonim kullanıcı tanımlayıcısı (misafir oturumları için)</li>
+        <li>Hesap oluşturma tarihi ve son giriş zaman damgası</li>
+      </ul>
+
+      <h3>2.2 Bilişsel Değerlendirme Verileri</h3>
+      <ul>
+        <li>10 farklı bilişsel test türünden sonuçlar (Rakam Dizisi, Görsel Bellek, Sürekli Dikkat, Flanker, WCST, Görev Değiştirme, Hanoi Kulesi, Mantık Bulmacaları, Zihinsel Aritmetik, Sayılar ve İşlemler)</li>
+        <li>Bilişsel düzey puanları ve genel profil değerlendirmeleri</li>
+        <li>Değerlendirme tamamlanma zaman damgaları ve oturum meta verileri</li>
+      </ul>
+
+      <h3>2.3 EEG / Biyometrik Veriler</h3>
+      <ul>
+        <li>Bağlı BLE cihazdan 256 Hz örneklemede ham EEG sinyalleri</li>
+        <li>Hesaplanan beyin dalgası bant güçleri: Delta, Theta, Alfa, Beta, Gama</li>
+        <li>Türetilmiş bilişsel endeksler: Dikkat düzeyi, Rahatlama düzeyi, Bilişsel Yük</li>
+        <li>Oturum süresi ve cihaz tanımlayıcıları</li>
+      </ul>
+
+      <h3>2.4 Antrenman ve İlerleme Verileri</h3>
+      <ul>
+        <li>Antrenman oturumu kayıtları (tamamlanan egzersizler, puanlar, zaman damgaları)</li>
+        <li>Haftalık ilerleme raporları ve trend analizleri</li>
+        <li>Bildirim tercihleri ve hatırlatıcı programları</li>
+      </ul>
+
+      <h3>2.5 Cihaz ve Teknik Bilgiler</h3>
+      <ul>
+        <li>Cihaz türü ve işletim sistemi sürümü</li>
+        <li>Bluetooth cihaz bağlantı günlükleri</li>
+        <li>Uygulama çökme raporları ve performans tanılamaları (Firebase Crashlytics aracılığıyla)</li>
+        <li>Yerel olarak saklanan dil ve tema tercihleri</li>
+      </ul>
+
+      <div class="data-grid">
+        <div class="data-item">
+          <div class="label">Depolama</div>
+          <div class="value">Firebase Firestore (bulut) + SharedPreferences (yerel)</div>
+        </div>
+        <div class="data-item">
+          <div class="label">Kimlik Doğrulama</div>
+          <div class="value">Firebase Authentication</div>
+        </div>
+        <div class="data-item">
+          <div class="label">Platform</div>
+          <div class="value">Android ve iOS</div>
+        </div>
+        <div class="data-item">
+          <div class="label">Veritabanı</div>
+          <div class="value">cortex-able-bridge (özel Firestore)</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🎯</span> 3. Bilgilerinizi Nasıl Kullanıyoruz</h2>
+      <p>Toplanan verileri aşağıdaki amaçlar için kullanıyoruz:</p>
+      <ul>
+        <li><strong>Temel hizmetler:</strong> Bilişsel değerlendirmeleri, antrenman oturumlarını ve EEG analizini çalıştırma</li>
+        <li><strong>Kişiselleştirme:</strong> Bilişsel profilinize göre zorluk seviyelerini ve antrenman programlarını uyarlama</li>
+        <li><strong>İlerleme takibi:</strong> Haftalık raporlar ve trend grafikleri oluşturma</li>
+        <li><strong>Bildirimler:</strong> Günlük hatırlatıcılar ve antrenman tamamlama uyarıları gönderme (onayınızla)</li>
+        <li><strong>Güvenlik:</strong> Kullanıcıların kimliğini doğrulama ve yetkisiz erişimi önleme</li>
+        <li><strong>İyileştirme:</strong> Uygulamayı geliştirmek için anonimleştirilmiş kullanım kalıplarını analiz etme</li>
+        <li><strong>Yasal uyum:</strong> Geçerli hukuk kapsamındaki yükümlülüklerimizi yerine getirme</li>
+      </ul>
+      <div class="highlight">
+        Bilişsel veya EEG verilerinizi reklam amaçlı <strong>kullanmıyoruz</strong> ve kişisel verilerinizi üçüncü taraflara <strong>satmıyoruz</strong>.
+      </div>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🔗</span> 4. Veri Paylaşımı ve Üçüncü Taraflar</h2>
+      <p>Verileri yalnızca aşağıdaki sınırlı durumlarda paylaşırız:</p>
+
+      <h3>4.1 Hizmet Sağlayıcılar</h3>
+      <ul>
+        <li><strong>Google Firebase:</strong> Kimlik doğrulama, Firestore veritabanı, Crashlytics tanılamaları — Google'ın Gizlilik Politikası'na tabidir</li>
+        <li><strong>Google ile Giriş / Apple ile Giriş:</strong> OAuth kimlik sağlayıcılar — kendi politikalarına tabidir</li>
+        <li><strong>Google Fonts (Poppins):</strong> CDN üzerinden yazı tipi teslimi — kişisel veri iletilmez</li>
+      </ul>
+
+      <h3>4.2 Sağlık Platformları</h3>
+      <ul>
+        <li><strong>Apple HealthKit (iOS):</strong> Veriler yalnızca açık izninizle okunabilir/yazılabilir</li>
+        <li><strong>Android Health Connect:</strong> Veriler yalnızca açık izninizle okunabilir/yazılabilir</li>
+      </ul>
+
+      <h3>4.3 Yasal Gereklilikler</h3>
+      <p>Yasa, mahkeme kararı veya kullanıcılarımızın haklarını ve güvenliğini korumak için zorunlu olduğunda verileri ifşa edebiliriz.</p>
+
+      <h3>4.4 Şirket Devri</h3>
+      <p>Birleşme veya satın alma durumunda verileriniz devredilebilir. Böyle bir devir gerçekleşmeden önce Uygulama içi bildirim veya e-posta yoluyla bilgilendirilirsiniz.</p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">📍</span> 5. Veri Depolama ve Saklama</h2>
+      <ul>
+        <li>Veriler, <code>cortex-able-bridge-7fdf4</code> projesi için yapılandırılan bölgedeki Google Cloud (Firestore) sunucularında depolanır</li>
+        <li>Hesap ve değerlendirme verileri, hesabınız aktif olduğu sürece saklanır</li>
+        <li>Hesap silinmesinin ardından verileriniz <strong>30 gün</strong> içinde kalıcı olarak silinir</li>
+        <li>EEG oturum verileri yalnızca ekleme modundadır; destek yoluyla silme talep edebilirsiniz</li>
+        <li>Yerel tercihler (tema, dil) cihazınızda depolanır ve uygulama kaldırıldığında temizlenir</li>
+      </ul>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🔒</span> 6. Veri Güvenliği</h2>
+      <ul>
+        <li>İletim halindeki tüm veriler TLS/HTTPS ile şifrelenir</li>
+        <li>Firestore Güvenlik Kuralları <code>request.auth.uid == resource.data.userId</code> kuralını uygular — yalnızca kendi verilerinize erişebilirsiniz</li>
+        <li>Kimlik doğrulama tokenleri cihaz düzeyinde Güvenli Depolama'da saklanır (iOS Keychain / Android Keystore)</li>
+        <li>Firebase yapılandırmamızın düzenli güvenlik incelemelerini gerçekleştiriyoruz</li>
+        <li>Hassas kimlik bilgileri hiçbir zaman kaynak kodda veya istemci paketlerinde saklanmaz</li>
+      </ul>
+      <div class="highlight">
+        Hiçbir elektronik iletim yöntemi %100 güvenli değildir. Verilerinizi korumak için çaba göstermekle birlikte mutlak güvenliği garanti edemeyiz.
+      </div>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">📱</span> 7. Cihaz İzinleri</h2>
+      <p>Uygulama aşağıdaki cihaz izinlerini talep eder:</p>
+
+      <h3>Android</h3>
+      <ul>
+        <li><strong>BLUETOOTH_SCAN / BLUETOOTH_CONNECT</strong> (Android 12+) veya <strong>ACCESS_FINE_LOCATION</strong> (eski sürümler): EEG BLE cihazlarını keşfetmek ve bağlanmak için gereklidir</li>
+        <li><strong>Health Connect</strong>: Giyilebilir sağlık verisi entegrasyonu için isteğe bağlı</li>
+        <li><strong>POST_NOTIFICATIONS</strong> (Android 13+): Antrenman hatırlatıcıları ve uyarılar için</li>
+      </ul>
+
+      <h3>iOS</h3>
+      <ul>
+        <li><strong>NSBluetoothAlwaysUsageDescription</strong>: EEG cihazı BLE bağlantısı için gereklidir</li>
+        <li><strong>HealthKit</strong> (arka planda teslim ile okuma/yazma): İsteğe bağlı sağlık verisi entegrasyonu</li>
+        <li><strong>Apple ile Giriş</strong>: Kimlik doğrulama</li>
+      </ul>
+      <p>Cihazınızın Ayarlar bölümünden izinleri istediğiniz zaman iptal edebilirsiniz. Bluetooth iznini iptal etmek EEG işlevselliğini devre dışı bırakır.</p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">👤</span> 8. Haklarınız</h2>
+      <p>Bulunduğunuz yargı bölgesine bağlı olarak aşağıdaki haklara sahip olabilirsiniz:</p>
+      <ul>
+        <li><strong>Erişim:</strong> Hakkınızda tuttuğumuz kişisel verilerin bir kopyasını talep etme</li>
+        <li><strong>Düzeltme:</strong> Hatalı verilerin düzeltilmesini talep etme</li>
+        <li><strong>Silme:</strong> Hesabınızın ve ilgili verilerin silinmesini talep etme</li>
+        <li><strong>Taşınabilirlik:</strong> Verilerinizi makine tarafından okunabilir biçimde talep etme</li>
+        <li><strong>Kısıtlama:</strong> Verilerinizin işlenmesini sınırlamamızı talep etme</li>
+        <li><strong>İtiraz:</strong> Belirli işleme türlerine itiraz etme</li>
+        <li><strong>Onayı geri çekme:</strong> Daha önce verilen onayı istediğiniz zaman geri çekme</li>
+      </ul>
+      <p>Bu hakları kullanmak için aşağıdaki e-posta adresinden bize ulaşın. <strong>30 gün</strong> içinde yanıt vereceğiz.</p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🧒</span> 9. Çocukların Gizliliği</h2>
+      <p>
+        Cortex Able Bridge, <strong>13</strong> yaşın altındaki çocuklara (AB'de GDPR kapsamında 16 yaşın altı) yönelik değildir.
+        Çocuklardan bilerek kişisel bilgi toplamıyoruz. Bir çocuğun kişisel bilgi sağladığını öğrenirsek derhal sileriz.
+        Bir çocuğun bize veri sağladığını düşünüyorsanız lütfen hemen iletişime geçin.
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🌍</span> 10. Uluslararası Veri Transferleri</h2>
+      <p>
+        Verileriniz, Google'ın sunucularının bulunduğu Amerika Birleşik Devletleri dahil olmak üzere ikamet ettiğiniz
+        ülkenin dışındaki ülkelerde işlenebilir. Uygulamayı kullanarak bu transfere onay vermiş olursunuz. Geçerli
+        veri koruma yasalarına uygun olarak gerekli güvencelerin mevcut olmasını sağlıyoruz.
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🔔</span> 11. Push Bildirimleri</h2>
+      <p>
+        Günlük hatırlatıcılar, haftalık ilerleme raporları ve antrenman tamamlama uyarıları için push bildirimleri
+        gönderebiliriz. Bildirimleri istediğiniz zaman cihaz Ayarlarından veya Uygulama içi bildirim tercihlerinden
+        devre dışı bırakabilirsiniz. Bildirimleri devre dışı bırakmak temel Uygulama özelliklerini etkilemez.
+      </p>
+    </div>
+
+    <div class="section-card">
+      <h2><span class="icon">🔄</span> 12. Bu Politikada Yapılan Değişiklikler</h2>
+      <p>
+        Bu Gizlilik Politikasını zaman zaman güncelleyebiliriz. Güncelleme yaptığımızda üstteki "Son güncelleme"
+        tarihini değiştireceğiz. Önemli değişiklikler için, değişiklik yürürlüğe girmeden en az <strong>14 gün</strong> önce
+        uygulama içi bildirim veya e-posta yoluyla sizi bilgilendireceğiz. Yürürlük tarihinden sonra devam eden
+        kullanım, güncellenmiş politikanın kabulü anlamına gelir.
+      </p>
+    </div>
+
+    <div class="contact-box">
+      <h2>📬 Bize Ulaşın</h2>
+      <p>Gizlilik soruları, veri talepleri veya haklarınızı kullanmak için lütfen iletişime geçin:</p>
+      <p>
+        <strong>Motivex Intelligence</strong><br/>
+        E-posta: <a href="mailto:info@motivexintelligence.com">info@motivexintelligence.com</a>
+      </p>
+    </div>
+
+  </main>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Motivex Intelligence. All rights reserved. / Tüm hakları saklıdır.</p>
+  <p style="margin-top:6px;">Cortex Able Bridge — Android &amp; iOS</p>
+</footer>
+
+<script>
+  function setLang(lang) {
+    document.querySelectorAll('[data-lang]').forEach(el => {
+      el.classList.toggle('show', el.dataset.lang === lang);
+    });
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+    document.documentElement.lang = lang;
+  }
+
+  // Auto-detect browser language
+  (function () {
+    const browserLang = navigator.language || navigator.userLanguage || 'en';
+    if (browserLang.startsWith('tr')) setLang('tr');
+  })();
+</script>
+
+</body>
+</html>
